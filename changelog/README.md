@@ -6,6 +6,17 @@ icon: arrows-retweet
 
 > Update Mega Menu Pro + Header Builder using the [Updater](https://etch.designwithcracka.com/mmpro-updater/).
 
+## Version 1.3.3 - December 19, 2026
+
+_Update path from v1.3.2: Component_
+
+### Fixes
+
+* **The Mobile Breakpoint prop now works on Etch Studio.** Before, the menu switched to mobile at 1200px, whatever width you set. If you changed the 1200px values in your stylesheet by hand to get around it, you can keep them. The update works either way.
+* **The Offcanvas Mode prop works on Etch Studio too.** It had the same problem. Full only.
+
+***
+
 ## Version 1.3.2 - November 1, 2026
 
 _Update path from v1.3.1: Component_
